@@ -19,7 +19,6 @@ on a regular basis and the ones who have different prioritizations. Despite the 
 
 - Problem domain - Satisfied - [Requirements](requirements)
 
-![Aurdino1](uploads/1c13f8fa2d9363a2e427f7d6b1ece170/Aurdino1.png)
-
+![Aurdino1](uploads/87bee3d551f6f8ea04d815f4c1d6a6d7/Aurdino1.png)
 
 **NOTE:** We guide you to the mail-list found in [Development](development) for questions or discussions regarding the content of this wiki.

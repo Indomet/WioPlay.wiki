@@ -7,3 +7,5 @@
 **Accelerometer**
 - R3: C shall..
 - R4: D shall..
+
+[SRS Requirements](Srs-requirements)

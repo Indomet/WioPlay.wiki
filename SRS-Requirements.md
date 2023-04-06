@@ -10,6 +10,7 @@
 - The system shall return a list of results based on a search term
 - The system shall allow the user to download a specific song
 - The system shall allow users to pause, resume, skip, seek, and roll back to the previous song
+- The system shall allow users to control the volume of the current song
 
 # Constraints:
 - Music will only be played if movement is detected

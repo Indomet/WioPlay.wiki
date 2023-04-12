@@ -18,7 +18,7 @@ Lastly, upon creation of an issue, the following actions must be done:
 # Labels - _Agreed convention of structuring issues_
 The foundational system for distinguishing the importance of the existing issues in conjunction with the predetermined plan possesses 4 distinct categories and 14 unique tags:
 
-![GitLab_-_Label_System2](uploads/a1068e9023e0c0ce00b171e82b568149/GitLab_-_Label_System2.png)
+![GitLab_-_Label_System2](uploads/76a762a2ad8dee95027c65cd25c8ac4e/GitLab_-_Label_System2.png)
 
 
 # Commits

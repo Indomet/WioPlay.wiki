@@ -21,5 +21,20 @@ The foundational system for distinguishing the importance of the existing issues
 ![GitLab_-_Label_System2](uploads/a1068e9023e0c0ce00b171e82b568149/GitLab_-_Label_System2.png)
 
 
+# Commits
+TODO
+
+# Merge requests
+TODO
+
+# Closing issues
+TODO
+
+# Branches
+TODO
+
+# Kanban board
+TODO
+
 # Code
 - Each issue has a [code-implementation](code)

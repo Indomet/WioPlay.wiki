@@ -6,3 +6,7 @@
 - # Sitemap
 
 ![image](uploads/74a4c78f633a71567de1792af5d3fdf5/image.png)
+
+- # Component Diagram
+
+![comp_chart.drawio__1_](uploads/75ae8e9e6515e81e3a06984b97881a2c/comp_chart.drawio__1_.png)

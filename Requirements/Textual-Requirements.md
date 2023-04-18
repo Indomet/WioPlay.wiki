@@ -6,7 +6,7 @@
 - **Story #5**: As a user, I want the system to interpret my voice commands so that I can search without typing
 - **Story #6**: As a user, I want the app to have a page that provides an overview of my workout progress so that I can conveniently see my progress for a workout 
 - **Story #7**: As a user, I want the app to have a page that provides an overview of my workout progress so that I can conveniently see my progress for a workout
-- **Story #9**: - As a user I want to see a burndown chart so that I can track my current progress in my workout
+- **Story #9**: As a user I want to see a burndown chart so that I can track my current progress in my workout
 - **Story #10**: As a user I want to start a workout and conveniently enter weight, exercise duration and goal so that I don't have to repeatedly enter them
 
 ### Epic 1: Media Player

@@ -3,6 +3,7 @@
 - **Story #2** As a user, I want to convert YouTube links to mp3 so that I can listen to them while working out
 -  **Story #3**: As a user, I want to be able to see how many calories I burn so that I can stay on track with my fitness goals
 - **Story #5**: As a user, I want the system to interpret my voice commands so that I can search without typing
+- **Story 4**: As a user, I want to keep track of the number of calories that I have burnt so that I am aware of my physical progress
 - **Story #6**: As a user, I want the app to have a page that provides an overview of my workout progress so that I can conveniently see my progress for a workout 
 - **Story #7**: As a user, I want the app to have a page that provides an overview of my workout progress so that I can conveniently see my progress for a workout
 - **Story #9**: - As a user I want to see a burndown chart so that I can track my current progress in my workout

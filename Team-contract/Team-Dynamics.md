@@ -8,7 +8,7 @@ Discord facilitates  easy communication that is on demand by either joining call
 * The team has internally split into teams of 3, in order to follow scaled agile framework in order to maximize our productivity. We have internally split into 3 teams. The android studio team, the Arduino team and finally the song playing and downloading team.
 
 ## Handling documents and files
-The team puts documents in both a drive folder that we have created and in  two discord channels  called "Links" and "Documents"
-##Conflict resolution
+* The team puts documents in both a drive folder that we have created and in  two discord channels  called "Links" and "Documents"
+## Conflict resolution
 * In our team, we value open communication and constructive conflict resolution. When conflicts arise, we will follow a clear process to address them in a professional and respectful and professional manner.
 Therefore, if a discussion about the issue doesn't resolve the conflict, the issue will be taken to the entire group an a majority vote will be held.

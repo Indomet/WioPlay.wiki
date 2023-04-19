@@ -1,4 +1,3 @@
-# Team Contract
 The purpose of a team contract is to ensure that all team members are on the same page regarding the goals and objectives of the project, as well as how they will work together to achieve those goals.
 
 ## Why we use a Team Contract?

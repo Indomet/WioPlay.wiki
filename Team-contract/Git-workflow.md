@@ -46,7 +46,11 @@ The following sub-phrases in the message gives the observer the following insigh
 
 
 # Merge requests
-TODO
+This section concerns two roles with differing obligations:
+
+- **Code-implementer:** The one pushing the code to a remote branch must confirm that the changes are executable and do these changes in a relevant branch. Once the changes are ready to be pushed to a comprehensive representative branch such as main, creating a merge request that serves as a validation process to protect high-status-branches is imperative.
+
+- **Reviewer:** The one reviewing the code in the merge request, that either approves or denies the requested merge. Reviewers are also held accountable for providing constructive feedback, enlightening both positive and negative aspects of the code in a sympathetic way favoring the team dynamics.
 
 # Closing issues
 TODO

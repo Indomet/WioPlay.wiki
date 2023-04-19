@@ -1,0 +1,4 @@
+- The user must have a WIO terminal with a speaker
+- The user must have an android phone
+- An active internet connection is required to search for songs
+- The user only downloads copyright free music

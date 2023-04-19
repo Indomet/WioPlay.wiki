@@ -1,0 +1,3 @@
+- Music will only be played if movement is detected
+- The amount of songs that a user can download is limited by the SD card
+- The android phone must use API 30 or older as the PAHO MQTT library doesn't support newer versions

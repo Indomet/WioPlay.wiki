@@ -22,6 +22,6 @@ Alternatively, the built in accelerometer in the WIO terminal can be used as wel
 ### Use Case
 For our app, we want to track the user's movements during a workout session in order to calculate how many calories they burn. The Grove-Accelerometer can detect even the smallest changes in acceleration. By measuring the user's movements, we can accurately track their workouts  and provide real-time feedback on their progress.
 
-![Digital_Accelerometer_Sensor_Connector1.5g](![3_aix_acc](uploads/4f181536ae2270cb35246366d38910a8/3_aix_acc.jpg)
+![Digital_Accelerometer_Sensor_Connector1.5g](![3_aix_acc](uploads/4f181536ae2270cb35246366d38910a8/3_aix_acc.jpg))
 
 

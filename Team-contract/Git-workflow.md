@@ -58,7 +58,8 @@ This section concerns two roles with differing obligations:
 We only close issues when they are 100% done, meaning they must be executable, satisfy every acceptance criteria and comply with our design-standards where the avoidance of repeatable code is the centralized concept.
 
 # Branches
-TODO
+
+Aiming to protect the main branch, we are working with feature-branches originating from issues. Firstly we push working changes to that branch, and once the functionality contained in the branch is done, we merge to main.
 
 # Kanban board
 TODO

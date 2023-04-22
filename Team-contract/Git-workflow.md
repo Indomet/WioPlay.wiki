@@ -61,8 +61,11 @@ We only close issues when they are 100% done, meaning they must be executable, s
 
 Aiming to protect the main branch, we are working with feature-branches originating from issues. Firstly we push working changes to that branch, and once the functionality contained in the branch is done, we merge to main.
 
-# Kanban board
-TODO
+# Kanban boards
+- `Development`: solely consists of open and closed issues, providing an overview of the progress of the entirety of the project from start to finish
+
+- `Sprints Board`: its foundational architecture is based on the three tags dividing the timeline of the project into three equal parts (_Sprint 1_, _Sprint 2_, _Sprint 3_), providing an overview of our progress in each sprint
+
 
 # Code
 - Each issue has a [code-implementation](code)

@@ -1,6 +1,6 @@
 # Scope
 
-[Sprint 1 issues](https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/?label_name%5B%5D=Sprint%201)
+[Sprint 1 issues](https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/?sort=created_asc&state=closed&label_name%5B%5D=Sprint%201&first_page_size=20)
 
 # Challenges and Lessons Learned
 

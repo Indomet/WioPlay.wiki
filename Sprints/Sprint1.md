@@ -8,7 +8,7 @@ Plan ahead in a more systematic in regards of the integration of libraries. Firs
 
 # Learning Outcomes
 
-We learned how to divide issues in a structured way with the help of labels, allowing us to clearly distinguish each issue's significance, state, type and effort required. This gives us a more accurate perception of the current state of the project and helps us ensure that we are progressing in the most optimal way.
+We learned how to divide issues in a structured way with the help of labels such that it aids in the synchronization of the teams git workflow, allowing us to clearly distinguish each issue's significance, state, type and effort required. This gives us a more accurate perception of the current state of the project and helps us ensure that we are progressing in the most optimal way.
 
 
 # Video Demo

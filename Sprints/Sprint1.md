@@ -13,4 +13,7 @@ We learned how to divide issues in a structured way with the help of labels, all
 
 # Video Demo
 
-TODO: Link video here
+[Video Demo](https://drive.google.com/file/d/1exl-ApQkKu735IQQ69jkn4AGBAOfb0_m/view?usp=sharing)
+
+# Presentation
+[Presentation](https://docs.google.com/presentation/d/1O4xi669tLfWb0HjsvKkDuAyZMaqbie4diDPNo0B09KM/edit?usp=sharing)

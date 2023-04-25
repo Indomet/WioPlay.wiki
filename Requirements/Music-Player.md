@@ -8,3 +8,5 @@
 ## Non-functional requirements 
 
 - The sound quality should provide an enjoyable experience for the user, maintaining a minimum average rating of 8/10 in studies conducted on populations greater than 100
+
+- The system shall allow the user to control the current song (skip, previous, pause, resume)

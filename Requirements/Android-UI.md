@@ -11,6 +11,7 @@ https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-pr
 * The app shall allow the user to start a workout to input the calorie goal and duration https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/18
 * The app shall save all user data such as height, weight, total calories, calorie credits, etc. https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/31
 * The app shall allow the user to spend their calorie credits to unlock more songs in the song library. https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/16
+* The app shall store the song library data so that user progress is not lost from terminating the app. https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/15
 ## Non-functional requirements 
 * The app shall maintain unified design elements and guidelines that ensure visual consistency throughout the application.
 * Navigating through the apps pages should be intuitive and easy

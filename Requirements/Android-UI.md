@@ -1,11 +1,14 @@
 ## Functional Requirements 
-* The app shall have multiple pages that the user can navigate through
-* The app shall have a settings page that allows the user to update their information
-* The app shall allow the user to change their username
+* The app shall have multiple pages that the user can navigate through; [Issue](https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/work_items/7?iid_path=true)
+* The app shall have a settings page that allows the user to update their information'
+Related issues: https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/13 https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/10
+* The app shall allow the user to change their username https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/36
 * The app shall allow the user to write feedback to the developers
 * The app shall be able to visually display how many calories a user burns during their workout
-* The app shall be able to display statistics about the users workout such as calories burnt/minutes and/or estimated time to reach their calorie goal.
-* The app shall allow the user to start a workout
+https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/18
+
+* The app shall be able to display statistics about the users workout such as calories burnt/minutes and/or estimated time to reach their calorie goal https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/22
+* The app shall allow the user to start a workout to input the calorie goal and duration https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/18
 ## Non-functional requirements 
 * The app shall maintain unified design elements and guidelines that ensure visual consistency throughout the application.
 * Navigating through the apps pages should be intuitive and easy

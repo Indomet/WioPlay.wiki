@@ -9,6 +9,7 @@ https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-pr
 
 * The app shall be able to display statistics about the users workout such as calories burnt/minutes and/or estimated time to reach their calorie goal https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/22
 * The app shall allow the user to start a workout to input the calorie goal and duration https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/18
+* The app shall save all user data such as height, weight, total calories, calorie credits, etc. https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/31
 ## Non-functional requirements 
 * The app shall maintain unified design elements and guidelines that ensure visual consistency throughout the application.
 * Navigating through the apps pages should be intuitive and easy

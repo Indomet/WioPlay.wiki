@@ -4,7 +4,7 @@
 
 # Challenges and Lessons Learned
 
-* **Pull from main before the merge request:** We had a lot of merge conflicts after accepting the merge requests originating the fact that our local versions weren't up to date with the main branch
+* **Pull from main before the merge request:** We had a lot of merge conflicts when reviewing the merge requests originating the fact that our local versions weren't up to date with the main branch
 
 * **JSON deserialization in Arduino:** In the beginning when working with this task, we found it confusing on how to optimally approach this since the researching enlightened different ways of doing it accompanied by different libraries.
 
@@ -14,10 +14,9 @@
 - char* --> Pointer to data type char
 
 
+- **MQTT Broker:** We quickly realized that the public MQTT broker services that we were using such has hivemq.com or emqx.io were not very stable and were causing lots of disconnects and bugs within in our product, so it was clear to us that the broker that we're using should ideally be our own locally hosted one to steer clear of any potential bugs.
 
-- Use your own broker
-- The external ones can be unstable, they keep disconnecting
-
+- **Commits:** We learned that when committing, it is a better practice to commit in small cohesive commits instead of a single large one, this has many advantages which include safer failure prevention due to more frequent commits, other members getting features earlier, and less conflicts.
 
 
 # Learning Outcomes

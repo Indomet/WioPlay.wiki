@@ -17,15 +17,13 @@
 
 # Learning Outcomes
 
-**The importance of working in an agile way as a team:** Even though we have a discord bot in our discord channel that notifies us when changes are made remotely, we still need to communicate when important pushes to main are made. As for now, we have a discord channel solely responsible for storing the messages from the bot, but these changes represent every possible modification pertaining to this GitLab project `(Wiki, ReadMe, Milestones, Issues, Boards, commits in every branch, ...)`
+**The importance of working in an agile way as a team:** Even though we have a discord bot in our discord channel that notifies us when changes are made remotely, we still need to communicate when important pushes to main are made. As for now, we have a discord channel solely responsible for storing the messages from the bot, but these changes represent every possible modification pertaining to this GitLab project `(Wiki, ReadMe, Milestones, Issues, Boards, commits in every branch, ...)`. Although this wide range of information brings awareness to each member in the group on what changes in the project are made, we realized that in the context of finding the merge requests, the channel becomes bloated caused by the large quantity of messages. Many members have therefore started coding on a new feature using an outdated version of main, entailing larger merge conflicts in the future.
 
 
 - We only want to see the pushes to main
 
-- Thus, we don't pay as much attention to each message due to the large quantity of messages
 - The learning outcome is that we need to communicate important remote changes that quickly needs to be pulled to surpress the severity of the presumptive merge conflicts
 - There are two individuals involved in the merge conflicts --> They are aware of this, but the other guys may not be aware of this, since it's easy to miss the merge-conflict-message
-
 
 
 

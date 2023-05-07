@@ -23,7 +23,7 @@
 # Presentation
 [Presentation](https://docs.google.com/presentation/d/1iMLJsWGLVXEmEzCHM3Cvd9zgAindMc6xGcffWIwjW60/edit#slide=id.p)
 
-#Sprint 2 Retrospection
+# Sprint 2 Retrospection
 Overall, we feel that sprint 2 was extremely productive and have delivered many of the planned out features for the app during it. From the android UI to the terminal, our progress was exponentially better, indubitably due to increasing familiarity with the technology we are working with. Communication regressed and yet progressed at the same time. We met just as often on campus however we started communicating less while we are away. That change could have led to increased productivity as each member knew their role to play in the puzzle.
 
 One thing to note, the TA's highlighted that our commit numbers were either off or that some members are not doing enough. Upon reflection we beleive it was improper commits at the start of the project as changes were pushed in large chunks instead of smaller pieces. Not to say that unequal contribution is not completely absent, as with any team project, the degree of contribution will vary based on numerous factors.

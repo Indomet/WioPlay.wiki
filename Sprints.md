@@ -14,7 +14,7 @@ The sprints page is for the team to plan and review how the sprints went. We pla
 * Android and WIO functionality merge
 * Song library
 
-## Sprint 2 Overview
+## Sprint 3 Overview
 ### Deliverables 
 * Settings tab rework
 * WIO music streaming based on phone songs selected input

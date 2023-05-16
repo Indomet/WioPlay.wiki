@@ -21,28 +21,7 @@ The foundational system for distinguishing the importance of the existing issues
 ![GitLab_-_Label_System2](uploads/76a762a2ad8dee95027c65cd25c8ac4e/GitLab_-_Label_System2.png)
 
 
-# Commits
-Each commit message fulfils three criterias:
-- **Style:** `<verb> <information> intending to <reason>` in imperative mood
 
-The following sub-phrases in the message gives the observer the following insights of the newly implemented functionality:
-
-`verb` **-->** _an abstract picture of the implemented functionality_
-
-`information` **-->** _a context of the implemented functionality_
-
-`reason` **-->** _an insight into the impact of the implemented functionality_
-
-- **Content:** A 50-maximum-character textual description solely dedicated to deliver information regarding the new changes accompanied by the commit.
-
-- **Metadata:** No issue-number is included in the message itself. However, information concerning other related functionality that is affected by the new commit will be disclosed in `information` or `reason` if the associated issue is related to another issue.
-
-
-**Examples:**
-
-**1.** "_Add new class 'Apple' inheriting from 'Fruit' intending to improve the design by removing redundancy_"
-
-**2.** "_Fix 'MusicPlayer' intending to successfully play music_"
 
 
 # Merge requests

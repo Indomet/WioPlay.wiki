@@ -10,3 +10,6 @@
 
 # Android App Class Diagram
 ![image](uploads/45644dfed5d8a291dc5944060b903a8e/image.png)
+
+# Sequence diagram for working out using the system
+![Sequence_diagram__3_](uploads/32b9d775ae811581dce3acedc0ae3947/Sequence_diagram__3_.png)

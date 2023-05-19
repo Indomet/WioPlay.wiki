@@ -5,7 +5,8 @@
 - The system shall allow the users to only play their unlocked songs
 - The system shall play the selected and unlocked song concurrently with the ongoing exercise
 - The system shall allow the user to switch songs on demand
-- The app shall maintain a song library.
+- The app shall maintain a song library. 
+- The system shall allow the user to pause songs on demand
 
 ## Non-functional requirements
 

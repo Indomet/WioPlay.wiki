@@ -6,7 +6,7 @@
 
 # Arduino Class Diagram
 
-![SystemsDevelopment\_-\_Arduino_Class_diagram.drawio](uploads/36d5f8333eb729f1f1f86174e587bb8e/SystemsDevelopment\_-\_Arduino_Class_diagram.drawio.png)
+![Arduino Class Diagram](uploads/a12187b9fb4e86ae05d30d94bce1eac0/UML_class.jpeg)
 
 # Android App Class Diagram
 ![image](uploads/45644dfed5d8a291dc5944060b903a8e/image.png)

@@ -1,11 +1,19 @@
-TODO: Add description here
+# Scope
 
-Notes - Challenges:
+[Sprint 3 issues](https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/?sort=created_asc&state=all&label_name%5B%5D=Sprint%203&first_page_size=20)
+
+# Out of scope
+
+Issues labeled `out-of-scope` signifies our future updates if we were to continue this project
+
+[Out-of-scope issues](https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/?label_name%5B%5D=out-of-scope)
+
+# Challenges and Lessons Learned
 
 * We couldn't send the pictures at the same time as the seconds - RAM limited, images were bigger than the music itself, you can't chunk the images - Hardware limitations
 * Sending song notes via MQTT - Too much space when sending string containing all notes - We came up with a solution to send sequential song-note-chunks
 
-Learning Outcomes:
+# Learning Outcomes
 
 Text
 
@@ -14,6 +22,12 @@ Lessons applicable to other courses (General, Team dynamics, Team management, Wh
 - Detailed plan of system and its interactions from the start - Use diagrams - Sequence diagrams
 - Because we developed our idea as the project progressed
 - This detailed plan will help us identify what interactions between systems to be implemented, then we would first make sure every connection works and then we would focus on implementing the features - Save time - Classes not bloated
+
+
+# Video
+
+Link here
+
 
 # Retrospection
 

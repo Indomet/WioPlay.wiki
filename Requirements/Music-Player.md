@@ -8,9 +8,10 @@
 - The system shall allow the user to pause songs on demand https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/merge_requests/42
 - The system shall store the users unlocked songs https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/15 https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/16
 - The WIO terminal shall have a UI for displaying the current song playing https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/26
+- The Wio Terminal should display an image and update it when a new song is requested https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/39
 
 ## Non-functional requirements
 
 - The sound quality should provide an enjoyable experience for the user, maintaining a minimum average rating of 8/10 in studies conducted on populations greater than 100
 - The system shall allow the user to control the current song (skip, previous, pause, resume)
-- The song library shall be easily extensible from the developer's point of view, meaning the code fulfils the open-closed principle
+- The song library shall be easily extensible from the developer's point of view, meaning the code fulfills the open-closed principle

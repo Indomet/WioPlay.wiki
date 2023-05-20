@@ -10,13 +10,26 @@ Issues labeled `out-of-scope` signifies our future updates if we were to continu
 
 # Challenges and Lessons Learned
 
-* We couldn't send the pictures at the same time as the seconds - RAM limited, images were bigger than the music itself, you can't chunk the images - Hardware limitations
-* Sending song notes via MQTT - Too much space when sending string containing all notes - We came up with a solution to send sequential song-note-chunks
+### Hardware limitations
+
+
+* **Impossibility of sending a MQTT-message of a string containing notes for an entire song:** Too much space when sending string containing all notes - We came up with a solution to send sequential song-note-chunks
+
+* **Impossibility of sending pictures along with the string of song notes:** RAM limited, images were bigger than the music itself, you can't chunk the images
+
+
+
+### Other
+
+* Text
+
 
 # Learning Outcomes
 
 Text
 
+
+### General reflection of all sprints
 Lessons applicable to other courses (General, Team dynamics, Team management, What we would be different if we would do the project again)
 
 - Detailed plan of system and its interactions from the start - Use diagrams - Sequence diagrams

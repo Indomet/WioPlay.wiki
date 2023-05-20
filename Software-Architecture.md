@@ -1,6 +1,6 @@
 ## Overview
 WioPlay consists of mainly 4 parts; an Android phone, a Wio Terminal, and a Grove Speaker module. The phone functions mainly to communicate the song that the user selected to play and user settings to the Wio terminal, such that the Wio Terminal can send the correct song with the corresponding frequencies.
-The Wio Terminal calculates the calories burnt burnt the user by using the accelerometer data and forwarding it to the phone such that the phone can display useful statistics.
+The Wio Terminal calculates the calories burnt by the user by using the accelerometer data and forwarding it to the phone such that the phone can display useful statistics.
 
 ## Components 
 * [Wio Terminal (with built-in accelerometer)](https://wiki.seeedstudio.com/Wio-Terminal-Getting-Started/)

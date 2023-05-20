@@ -1,4 +1,6 @@
 - **All diagrams are a preliminary analysis of our minimal viable product and is subject to change based on time constraints**
+# Component Diagram Of The Entire System 
+![projectcomponent__1_](uploads/96c8d464a24ca39fd87c22d93f04bbc9/projectcomponent__1_.jpg)
 
 # Sitemap
 

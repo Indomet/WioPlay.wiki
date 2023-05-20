@@ -18,15 +18,20 @@ Issues labeled `out-of-scope` signifies our future updates if we were to continu
 * **Impossibility of sending pictures along with the string of song notes:** RAM limited, images were bigger than the music itself, you can't chunk the images
 
 
-
 ### Other
 
-* Text
+* Work closer to the main branch - Push to main more frequently to avoid large, complex and time consuming merge conflicts
+
+
+* Clone local back-up repositories or push changes remotely on seperate branches before merging branches whose internal functionalities are differantiated by a significant number of commits - Prevent the loss of changes
+
 
 
 # Learning Outcomes
 
-Text
+
+* **There is more than one way to protect main:** We were previously only aware of creating branches from the master branch, but one more important aspect is to push on a frequent basis to main. This entails more testing, since we must ensure that this branch always works regardless of state in the project, however it easily is broken by the resulting complexity of the merge requests accompanied by many commits
+
 
 
 ### General reflection of all sprints

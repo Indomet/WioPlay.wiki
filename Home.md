@@ -11,11 +11,11 @@ The problem domain is decomposed into concrete [Requirements](requirements).
 
 WioPlay serves the purpose of depicting a more exciting way of looking at physical activities, by putting its users through the following cyclic procedure `(approach for satisfying the above-mentioned problem domain)`:
 
-* User starts a workout --> Select exercise type (walking, hiking, running), duration of workout and the calorie-goal to strive for
+* User starts a workout --> Select exercise type (walking, hiking, running), duration of workout and the calorie goal to strive for
 
-* Workout ends after specified workout-duration or when calorie-goal accomplished --> The number of burnt calories are added to the user's calorie-currency
+* Workout ends after specified workout duration or when calorie goal accomplished --> The number of burnt calories are added to the user's calorie-currency
 
-* User purchases songs to listen to using the calorie-currency --> The thought of unlocking more songs or enjoyment that can be utilized during the workouts is an inspiring thought invoking actions in alignment with our target customer's goals, to burn calories
+* User purchases songs to listen to using the calorie currency --> The thought of unlocking more songs or enjoyment that can be utilized during the workouts is an inspiring thought invoking actions in alignment with our target customer's goals, to burn calories
 
 
 ![Arduino](uploads/b167a1859487c1f6ed00012c9dfa17d2/1684614323983-removebg-preview.png)

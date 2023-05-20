@@ -3,7 +3,7 @@ WioPlay consists of mainly 4 parts; an Android phone, a Wio Terminal, and a Grov
 The Wio Terminal calculates the calories burnt burnt the user by using the accelerometer data and forwarding it to the phone such that the phone can display useful statistics.
 
 ## Components 
-* [Wio Terminal](url)
+* [Wio Terminal (with built-in accelerometer)](https://wiki.seeedstudio.com/Wio-Terminal-Getting-Started/)
 * An Android phone
 * [Grove - Speaker](https://wiki.seeedstudio.com/Grove-Speaker/#:~:text=The%20Grove%2D%20Speaker%20is%20a,DIY%20your%20own%20music%20box!)
 

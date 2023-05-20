@@ -19,5 +19,3 @@ WioPlay serves the purpose of depicting a more exciting way of looking at physic
 
 
 ![Aurdino1](uploads/87bee3d551f6f8ea04d815f4c1d6a6d7/Aurdino1.png)
-
-**NOTE:** We guide you to the mail-list found in [Development](development) for questions or discussions regarding the content of this wiki.

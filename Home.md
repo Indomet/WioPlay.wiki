@@ -18,4 +18,4 @@ WioPlay serves the purpose of depicting a more exciting way of looking at physic
 * User purchases songs to listen to using the calorie-currency --> The thought of unlocking more songs or enjoyment that can be utilized during the workouts is an inspiring thought invoking actions in alignment with our target customer's goals, to burn calories
 
 
-![Aurdino1](uploads/87bee3d551f6f8ea04d815f4c1d6a6d7/Aurdino1.png)
+![Arduino](uploads/f1fd90393caaa1065c09f161fe9439cc/1684614323983.jpg)

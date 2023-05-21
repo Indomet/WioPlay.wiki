@@ -2,7 +2,7 @@
 WioPlay consists of mainly 4 parts; an Android phone, a Wio Terminal, and a Grove Speaker module. The phone functions mainly to communicate the song that the user selected to play and user settings to the Wio terminal, such that the Wio Terminal can send the correct song with the corresponding frequencies.
 The Wio Terminal calculates the calories burnt by the user by using the accelerometer data and forwarding it to the phone such that the phone can display useful statistics.
 
-## Components 
+## Components
 * [Wio Terminal (with built-in accelerometer)](https://wiki.seeedstudio.com/Wio-Terminal-Getting-Started/)
 * An Android phone
 * [Grove - Speaker](https://wiki.seeedstudio.com/Grove-Speaker/#:~:text=The%20Grove%2D%20Speaker%20is%20a,DIY%20your%20own%20music%20box!)
@@ -16,24 +16,21 @@ TODO write the format of how the WIO communicates with the phone
 
 #### Android Application
 
-- We have a reusable method for serialization in Util.java: `objectToJSON(Object object)` that converts an object to a string
+- Two methods with different purposes in `Util.java`
 
 
-- We have a reusable method for deserialization in Util.java: `loadFields(Object object,JsonNode node, ObjectMapper mapper)`
+**objectToJSON(Object object)** - _Method for serialization converting object to string_
+
+- Usages:
+- In `NewWorkoutFragment.java` with the parameter `WorkoutManager.java`
+- In `SettingsFragment.java` with the parameter `User.java`
 
 
-- This method is used in two classes for two different purposes
-- 
+**loadFields(Object object,JsonNode node, ObjectMapper mapper)** - _Method for deserialization converting string to object_
 
-
-##### NewWorkoutFragment.java
-
-- Object type: WorkoutManager.java
-
-
-##### SettingsFragment.java
-
-- Object type: User.java
+- Usages:
+- In `WorkoutManager.java`
+- In `User.java`
 
 
 #### Wio terminal

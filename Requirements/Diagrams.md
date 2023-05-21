@@ -1,6 +1,6 @@
 
 # Component Diagram Of The Entire System 
-![component diagram](uploads/d8929635a6b60bbad417e69a2d79b2c3/compoprojectdia.drawio.png)
+![component diagram](uploads/fa77a6b7c21d9c40906747bd5c9b531b/compoprojectdia.drawio__1_.png)
 
 # Sitemap
 

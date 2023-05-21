@@ -2,7 +2,7 @@
 
 ## Android App
 
-The android app is used for a multitude of use cases that contribute to the overall functionality of the experience. In the app you can
+The Android app is used for a multitude of use cases that contribute to the overall functionality of the experience. In the app, you can
 
 * Play and choose music in the "Songs" tab
 * Start workouts and see statistics
@@ -16,24 +16,24 @@ When launching the app it will default to launching the songs tab and you will g
 
 ## Songs tab
 
-This is the Songs tab. In here you can see
+This is the Songs tab. Here you can see
 
-* Calorie Coins: This is the in app currency that is used to unlock songs
+* Calorie Coins: This is the in-app currency that is used to unlock songs
 * Search bar: Use the search bar to see if your favorite song is in our song library
 
 ![ha](uploads/b189fb1f22b31814cbffb3bedc041b27/ha.png)
 
-* List of songs: You can view the songs name, artist, length, album cover and how many Calorie Coins you need to unlock a song
+* List of songs: You can view the songs name, artist, length, album cover, and how many Calorie Coins you need to unlock a song
 
 ![ha](uploads/1c1ecbdec6612c9e0617bda14c5f79c3/ha.png)
 
 ### Unlocking songs
 
-As mentioned earlier, you will use Calorie coins to unlock songs with. Each new user starts off with 500 Calorie Coins to buy 2 songs to try them out.
+As mentioned earlier, you will use Calorie coins to unlock songs. Each new user starts off with 500 Calorie Coins to buy 2 songs to try out.
 
 ![image](uploads/ee2da333b59d623e792a310f1b78ba70/image.png)
 
-When you click on a song you want to unlock you will be shown this popup to confirm that you want to spend your calorie coins on it. Upon confirmation, the song will be unlocked for ever and you will be able to play it using the highlighted "Play" button
+When you click on a song you want to unlock you will be shown this popup to confirm that you want to spend your calorie coins on it. Upon confirmation, the song will be unlocked forever and you will be able to play it using the highlighted "Play" button
 
 ![ha](uploads/66695c429d53c01cf9371b7dba637360/ha.png)
 
@@ -47,9 +47,9 @@ In order to gather more Calorie Coins to unlock new songs with, you will have to
 
 ![ha](uploads/17e1e0c426348fd4d0649c81ed593375/ha.png)
 
-In the upper half of the workout tab, you can see a a couple of useful statistics indicated by the red marking of the above picture.
+In the upper half of the workout tab, you can see a couple of valuable statistics indicated by the red marking of the above picture.
 
-* To gather calorie coins, you first need to indicate the type of workout your going to engage in. Generally speaking, the more challenging the workout type is, the more Calorie Coins you will acquire. However before starting a workout, please input your data such that the WIO terminal can correctly and accurately calculate the calories you burn during a workout. To do so, please head over to the settings tab.
+* To gather calorie coins, you first need to indicate the type of workout you are going to engage in. Generally speaking, the more challenging the workout type is, the more Calorie Coins you will acquire. However, before starting a workout, please input your data such that the WIO terminal can correctly and accurately calculate the calories you burn during a workout. To do so, please head over to the settings tab.
 
 ## Settings tab
 
@@ -67,8 +67,8 @@ Once you decide to start a new workout, you will be greeted by this screen where
 
 ![ha](uploads/babc697104b15e54c44c6d75613b6f75/ha.png)
 
-* **Calorie goal:** This is your goal for the workout your about to start. You need to be physically moving to burn the calories and achieve the goal.
-* **Duration:** Indicates the length if time you will have to achieve your calorie goal. If you fail to achieve the calorie goal, then the workout will stop
+* **Calorie goal:** This is your goal for the workout you are about to start. You need to be physically moving to burn the calories and achieve the goal.
+* **Duration:** Indicates the length of time you will have to achieve your calorie goal. If you fail to achieve the calorie goal, then the workout will stop
 
 ### Workout tab statistics
 
@@ -76,7 +76,7 @@ Once you decide to start a new workout, you will be greeted by this screen where
 
 Back to the workout tab, you can see a bunch of useful statistics after you have started the workout
 
-* **Calories burnt progress bar:** The progress bar will let you visualize your progress of the calories burnt so far in relation the goal you set.
+* **Calories burnt progress bar:** The progress bar will let you visualize your progress of the calories burnt so far in relation to the goal you set.
 * **Stopwatch:** The stopwatch will let you know how the time elapsed so far
 * **Time left estimate:** This estimate will be calculated every time the terminal detects movement.
 
@@ -91,7 +91,7 @@ Pat yourself on the back champ :tada: and wipe off the sweat :muscle:
 ### Perquisites
 
 * Please ensure that you have a [Grove speaker module](https://wiki.seeedstudio.com/Grove-Speaker/) and a [Battery module](https://www.seeedstudio.com/Wio-Terminal-Chassis-Battery-650mAh-p-4756.html) that is connected to your WIO terminal and wait for the connection to be established
-* Lastly make sure you have an SD card insert in the highlighted slot below
+* Lastly, make sure you have an SD card inserted in the highlighted slot below
 
   ![1684675079761-removebg-preview](uploads/0617056c2c309d30909e14e2161f9199/1684675079761-removebg-preview.png)
 * Alternatively, if the connection gets stuck, try restarting the terminal using the highlighted button below
@@ -107,8 +107,8 @@ Pat yourself on the back champ :tada: and wipe off the sweat :muscle:
 There are 3 buttons that you can use on the terminal to control the flow of the music
 
 1. **Pause/Play button**
-2. **Next song button:** Will play the next song from the library that is present on the android phone
-3. **Previous song button:** Will play the previous song from the library that is present on the android phone Note: You can only play the next and previous songs that you unlocked in the android phone app Note: You can only pause/resume if a song is already playing
+2. **Next song button:** Will play the next song from the library that is present on the Android phone
+3. **Previous song button:** Will play the previous song from the library that is present on the Android phone Note: You can only play the next and previous songs that you unlocked in the Android phone app Note: You can only pause/resume if a song is already playing
 4. **Switch:** The switch is sued to switch between the current song (if any are playing) and the burndown chart
 
 ### Burndown chart display
@@ -131,6 +131,6 @@ However, if you failed to finish the workout during the timeframe given, you wil
 
 ### Working out with the WIO terminal
 
-Once you start a workout from the android app, just place the WIO terminal with the battery module connected in your pocket and you can start!
+Once you start a workout from the Android app, just place the WIO terminal with the battery module connected in your pocket and you can start!
 
-Then you can play songs, view the burndown chart, the current song etc. Enjoy!
+Then you can play songs, view the burndown chart, the current song, etc. Enjoy!

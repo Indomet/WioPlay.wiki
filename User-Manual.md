@@ -1,4 +1,3 @@
-
 [[_TOC_]]
 
 ## Android App
@@ -54,7 +53,7 @@ In the upper half of the workout tab, you can see a a couple of useful statistic
 
 ## Settings tab
 
-Here just input your data in the provided fields and hit the save button. 
+Here just input your data in the provided fields and hit the save button.
 
 ![ha](uploads/87fe946f37841bbdc2ce9e3a8ed78540/ha.png)
 
@@ -71,18 +70,64 @@ Once you decide to start a new workout, you will be greeted by this screen where
 * **Calorie goal:** This is your goal for the workout your about to start. You need to be physically moving to burn the calories and achieve the goal.
 * **Duration:** Indicates the length if time you will have to achieve your calorie goal. If you fail to achieve the calorie goal, then the workout will stop
 
-### Workout tab statistics 
+### Workout tab statistics
 
 ![image](uploads/5154b9e2e8a21ef3a531a60da6b2862f/image.png)
 
-Back to the workout tab, you can see a bunch of useful statistics after you have started the workout 
+Back to the workout tab, you can see a bunch of useful statistics after you have started the workout
 
 * **Calories burnt progress bar:** The progress bar will let you visualize your progress of the calories burnt so far in relation the goal you set.
 * **Stopwatch:** The stopwatch will let you know how the time elapsed so far
-* **Time left estimate:** This estimate will be calculated every time the terminal detects movement. 
+* **Time left estimate:** This estimate will be calculated every time the terminal detects movement.
 
 Once you achieve the calorie goal in the provided time duration, you will be greeted by this screen that pops some confetti in honor of the elbow grease you put into your workout
 
-Pat yourself on the back champ :tada: and wipe off the sweat :muscle: 
+Pat yourself on the back champ :tada: and wipe off the sweat :muscle:
 
 ![image](uploads/70ef0d7d903738c1bac707b2b9ccc091/image.png)
+
+## WIO Terminal
+
+### Perquisites
+
+* Please ensure that you have a [Grove speaker module](https://wiki.seeedstudio.com/Grove-Speaker/) and a [Battery module](https://www.seeedstudio.com/Wio-Terminal-Chassis-Battery-650mAh-p-4756.html) that is connected to your WIO terminal and wait for the connection to be established
+
+  //INSERT PIC OF WIO TERMINAL CONNECTED TO WIFI
+* Alternatively, if the connection gets stuck, try restarting the terminal using the highlighted button below
+
+  //INSETRT HIHGLIGHTED BUTTON OF WIO THAT IS STUCK
+
+### Song display
+
+//INSERT PIC OF HIGHLIGHTED SONG
+
+### Buttons
+
+There are 3 buttons that you can use on the terminal to control the flow of the music
+
+1. **Pause/Play button**
+2. **Next song button:** Will play the next song from the library that is present on the android phone
+3. **Previous song button:** Will play the previous song from the library that is present on the android phone Note: You can only play the next and previous songs that you unlocked in the android phone app Note: You can only pause/resume if a song is already playing
+4. **Switch:** The switch is sued to switch between the current song (if any are playing) and the burndown chart
+
+### Burndown chart display
+
+//INSERT PIC OF BURNDOWN CHART 
+
+///INSERT DESCPRITION AND EXPLAMNATION OF WHAT IT IS
+
+### End of workout display
+
+Upon achieving your calorie goal that you indicated from the phone, you will be presented with an end screen on the WIO terminal
+
+//Insert hihgligheted workout finished
+
+However, if you failed to finish the workout during the timeframe given, you will be presented with this screen
+
+//insert highligeted workout failed
+
+### Working out with the WIO terminal
+
+Once you start a workout from the android app, just place the WIO terminal with the battery module connected in your pocket and you can start!
+
+Then you can play songs, view the burndown chart, the current song etc. Enjoy!

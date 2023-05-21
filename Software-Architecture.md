@@ -35,4 +35,20 @@ TODO write the format of how the WIO communicates with the phone
 
 #### Wio terminal
 
-- Deserialization: Convert string to object
+- Deserialization
+- Convert string to object in `MqttConnection.h` in the following methods
+
+
+- Topic: "User/Data/Change"
+- `updateSettings(char json[])` --> Deserialize `User.java` object to access its variables
+
+
+- Topic: "User/Workout/Start"
+- `updateChart(char json[])` --> Deserialize `WorkoutManager.java` object to access its variables
+
+
+- Topic: "Music/Data/Change"
+- `updateSongData(char json[])` -- > Text
+
+
+- Topic: "Music/Loop" --> Text

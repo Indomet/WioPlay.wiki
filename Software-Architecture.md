@@ -33,9 +33,8 @@ TODO write the format of how the WIO communicates with the phone
 - In `User.java`
 
 
-#### Wio terminal
+#### Wio terminal - Deserialization methods
 
-- Deserialization
 - Convert string to object in `MqttConnection.h` in the following methods
 
 
@@ -51,7 +50,8 @@ TODO write the format of how the WIO communicates with the phone
 - `updateSongData(char json[])` -- > Text
 
 
-- Topic: "Music/Loop"
+- Topic: "Music/Loop" --> Execution trigger
+- Topic: "request/notes" --> Publish topic
 - `startStreaming()` --> Text
 
 

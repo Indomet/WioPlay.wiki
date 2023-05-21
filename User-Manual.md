@@ -93,14 +93,14 @@ Pat yourself on the back champ :tada: and wipe off the sweat :muscle:
 * Please ensure that you have a [Grove speaker module](https://wiki.seeedstudio.com/Grove-Speaker/) and a [Battery module](https://www.seeedstudio.com/Wio-Terminal-Chassis-Battery-650mAh-p-4756.html) that is connected to your WIO terminal and wait for the connection to be established
 * Lastly make sure you have an SD card insert in the highlighted slot below
 
-  //INSERT PIC OF WIO TERMINAL CONNECTED TO WIFI
+  ![1684675079761-removebg-preview](uploads/0617056c2c309d30909e14e2161f9199/1684675079761-removebg-preview.png)
 * Alternatively, if the connection gets stuck, try restarting the terminal using the highlighted button below
 
   //INSETRT HIHGLIGHTED BUTTON OF WIO THAT IS STUCK
 
 ### Song display
 
-//INSERT PIC OF HIGHLIGHTED SONG
+![1684675164787-removebg-preview](uploads/c6b768babb2a95d7a690377c10e37244/1684675164787-removebg-preview.png)
 
 ### Buttons
 

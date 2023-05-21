@@ -10,8 +10,10 @@ The Wio Terminal calculates the calories burnt by the user by using the accelero
 ## Overview of the system
 ![image](uploads/1f9c186b7b97f7c345d1e7b0dcb63304/image.png)
 
+## Overview of MQTT-topics
+![SystemsDevelopmentDiagram1](uploads/cda60079e2c020c00acce363f0d567ac/SystemsDevelopmentDiagram1.png)
+
 ## Communication specifics
-TODO write the format of how the WIO communicates with the phone 
 
 
 #### Android Application
@@ -36,6 +38,7 @@ TODO write the format of how the WIO communicates with the phone
 #### Wio terminal - Deserialization methods
 
 - Convert string to object in `MqttConnection.h` in the following methods
+- **Note:** All of the topics mentioned below can be found in [Overview Of MQTT Topics](#overview-of-mqtt-topics)
 
 
 - Topic: "User/Data/Change"

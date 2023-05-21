@@ -20,27 +20,25 @@ Issues labeled `out-of-scope` signifies our future updates if we were to continu
 
 ### Other
 
-* **Work closer to the main branch:** Push to the main more frequently to avoid large, complex, and time consuming merge conflicts
-
-
-* Clone local back-up repositories or push changes remotely on separate branches before merging branches whose internal functionalities are differentiated by a significant number of commits - Prevent the loss of changes
+* **Prevent loss of changes when merge conflicts arises:** Clone local back-up repositories or push changes remotely on separate branches before merging branches whose internal contents are differentiated by a significant number of commits
 
 * **In regards of code-implementation, there's always a way to optimize or polish one's code to fulfil its purpose:** In previous courses we learned about the SOLID principles for maintainability and the reduction of time complexity with efficient algorithms. In this course, one thing we learned among other things is that the way you write algorithms affects the space complexity. As mentioned earlier in this page, we couldn't send the song-notes in one whole string due to the resulting space required for the wio terminal to recieve it. Therefore, we changed the algorithm and divided the string into sequential sub-strings.
 
 
-
 # Learning Outcomes
 
-
-* **There is more than one way to protect the main:** We were previously only aware of creating branches from the master branch, but one more important aspect is to push on a frequent basis to the main. This entails more testing since we must ensure that this branch always works regardless of the state in the project, however it easily is broken by the resulting complexity of the merge requests accompanied by many commits
-
+* **There is more than one way to protect the main:** We were previously only aware of creating branches from the master branch, but one more important aspect is to push on a frequent basis to the main. This entails more testing since we must ensure that this branch always works regardless of the state in the project. However it easily is broken by the resulting complexity of the merge requests accompanied by many commits, and solving these conflicts of larger scale is not only risky, but time consuming and inefficient
 
 
 ### General reflection of all sprints
 Lessons applicable to other courses (General, Team dynamics, Team management, What we would be different if we would do the project again)
 
-- Detailed plan of the system and its interactions from the start - Use diagrams - Sequence diagrams
-- Because we developed our idea as the project progressed
+* **Detailed plan of the system and its interactions from the start:** At the start of this course, we set out on a kind of concrete plan, directing us all in a somewhat common direction. Nonetheless, as the project progressed the apparentity of our differing interpretations of the project's internal approaches grew.
+
+- This caused our - Because we developed our idea as the project progressed
+
+
+- Use diagrams - Sequence diagrams
 - This detailed plan will help us identify what interactions between systems to be implemented, then we would first make sure every connection works and then we would focus on implementing the features - Save time - Classes not bloated
 
 

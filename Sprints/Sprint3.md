@@ -43,7 +43,14 @@ Issues labeled `out-of-scope` signifies our future updates if we were to continu
 4. Outline comprehensive plan for the internal workings as well as the external communications for each existing component `(sequence diagram, software architecture, MQTT communication between devices, component diagram)`
 
 ##### Execution
-This detailed plan will help us identify what interactions between systems to be implemented, then we would first make sure every connection works and then we would focus on implementing the features - Save time - Classes not bloated
+**Note:** _The aforementioned planning procedure would help us identify what interactions between systems to be implemented_
+
+1. Create the necessary topics in the app and terminal
+2. Make sure every topic sends the correct message when it's supposed to
+3. The group decides on a particular topic to focus on and implements its associated functionalities
+
+**Note:** _This procedure would save us time because we were struggling with identifying the root of the MQTT errors because each class already contained a lot of functionality_
+
 
 
 # Video

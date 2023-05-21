@@ -1,5 +1,3 @@
-# Note Parser
-
 This page includes some insight and documentation about the Note Parser module of the project
 
 [TOC]

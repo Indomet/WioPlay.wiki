@@ -96,7 +96,7 @@ Pat yourself on the back champ :tada: and wipe off the sweat :muscle:
   ![1684675079761-removebg-preview](uploads/0617056c2c309d30909e14e2161f9199/1684675079761-removebg-preview.png)
 * Alternatively, if the connection gets stuck, try restarting the terminal using the highlighted button below
 
-  //INSETRT HIHGLIGHTED BUTTON OF WIO THAT IS STUCK
+  ![1684676966904](uploads/96930946c5b01d809608e65e43f8ebff/1684676966904.jpg)
 
 ### Song display
 

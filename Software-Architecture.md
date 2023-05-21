@@ -17,7 +17,13 @@ TODO write the format of how the WIO communicates with the phone
 #### Android Application
 
 - We have a reusable method for serialization in Util.java: `objectToJSON(Object object)` that converts an object to a string
+
+
+- We have a reusable method for deserialization in Util.java: `loadFields(Object object,JsonNode node, ObjectMapper mapper)`
+
+
 - This method is used in two classes for two different purposes
+- 
 
 
 ##### NewWorkoutFragment.java
@@ -28,7 +34,6 @@ TODO write the format of how the WIO communicates with the phone
 ##### SettingsFragment.java
 
 - Object type: User.java
-
 
 
 #### Wio terminal

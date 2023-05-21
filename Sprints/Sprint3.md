@@ -27,16 +27,22 @@ Issues labeled `out-of-scope` signifies our future updates if we were to continu
 
 # Learning Outcomes
 
+
+### This sprint
 * **There is more than one way to protect the main:** We were previously only aware of creating branches from the master branch, but one more important aspect is to push on a frequent basis to the main. This entails more testing since we must ensure that this branch always works regardless of the state in the project. However it easily is broken by the resulting complexity of the merge requests accompanied by many commits, and solving these conflicts of larger scale is not only risky, but time consuming and inefficient
 
 
 ### General reflection of all sprints
 Lessons applicable to other courses (General, Team dynamics, Team management, What we would be different if we would do the project again)
 
-* **Detailed plan of the system and its interactions from the start:** At the start of this course, we set out on a kind of concrete plan, directing us all in a somewhat common direction. Nonetheless, as the project progressed the apparentity of our differing interpretations of the project's internal approaches grew.
+* **Detailed plan of the system and its interactions from the start:** At the start of this course, we set out on a kind of concrete plan, directing us all in a somewhat common direction. Nonetheless, as the project progressed the apparentity of our differing interpretations of the project's internal approaches grew. This introduced an environment where we developed our ideas spontaneously founded on what we currently have and the deadlines to meet, which in turn lead to us having to devote more time to go through the process from idea to completed implementation.
 
-- This caused our - Because we developed our idea as the project progressed
+- The things we would have done differently if we would start the project all over again would be the following:
 
+1. Closely observe dates for deadlines and presentations
+2. Define target customer and problem domain to satisfy
+3. Create profound functionality-scope of project
+4. Outline comprehensive architecture / communications - MQTT
 
 - Use diagrams - Sequence diagrams
 - This detailed plan will help us identify what interactions between systems to be implemented, then we would first make sure every connection works and then we would focus on implementing the features - Save time - Classes not bloated

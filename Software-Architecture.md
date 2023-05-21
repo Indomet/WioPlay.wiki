@@ -33,24 +33,19 @@ Usages:
 
 #### Wio terminal - Deserialize upon reception of shared MQTT-topic in `MqttConnection.h`
 
-- **Note:** All of the topics mentioned below can be found in [Overview Of MQTT Topics](#overview-of-mqtt-topics)
+- **Note:** All of the topics mentioned below can be found in [Overview Of MQTT Topics](#overview-of-mqtt-topics). Keep in mind that not all of our topics are documented below, but are to be further discovered in the source code.
 
 
-- Topic: "User/Data/Change"
-- `updateSettings(char json[])` --> Deserialize `User.java` object to access its variables
+- Topic: "User/Data/Change" --> `updateSettings(char json[])` --> Deserialize `User.java` object to access its variables
 
 
-- Topic: "User/Workout/Start"
-- `updateChart(char json[])` --> Deserialize `WorkoutManager.java` object to access its variables
+- Topic: "User/Workout/Start" --> `updateChart(char json[])` --> Deserialize `WorkoutManager.java` object to access its variables
 
 
-- Topic: "Music/Data/Change"
-- `updateSongData(char json[])` -- > Text
+- Topic: "Music/Data/Change" --> `updateSongData(char json[])` -- > Text
 
 
-- Topic: "Music/Loop" --> Execution trigger
-- Topic: "request/notes" --> Publish topic
-- `startStreaming()` --> Text
+- Topic: "Music/Loop" --> Execution trigger --> `startStreaming()` --> Publish topic: "request/notes"
 
 
 - Topic: "Music/Song/Notes"

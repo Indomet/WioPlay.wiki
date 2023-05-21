@@ -15,29 +15,24 @@ The Wio Terminal calculates the calories burnt by the user by using the accelero
 
 ## Communication specifics
 
-
 #### Android Application
 
-- Two methods with different purposes in `Util.java`
-
+- The communication is heavily relient on the the following reusable methods in `Util.java`:
 
 **objectToJSON(Object object)** - _Method for serialization converting object to string_
 
-- Usages:
+Usages:
 - In `NewWorkoutFragment.java` with the parameter `WorkoutManager.java`
 - In `SettingsFragment.java` with the parameter `User.java`
 
-
 **loadFields(Object object,JsonNode node, ObjectMapper mapper)** - _Method for deserialization converting string to object_
 
-- Usages:
+Usages:
 - In `WorkoutManager.java`
 - In `User.java`
 
+#### Wio terminal - Deserialize upon reception of shared MQTT-topic in `MqttConnection.h`
 
-#### Wio terminal - Deserialization methods
-
-- Convert string to object in `MqttConnection.h` in the following methods
 - **Note:** All of the topics mentioned below can be found in [Overview Of MQTT Topics](#overview-of-mqtt-topics)
 
 

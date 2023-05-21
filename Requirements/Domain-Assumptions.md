@@ -1,4 +1,4 @@
-- The user must have a WIO terminal with a speaker and accelerometer
-- The user must have an android phone
+- The user must have a WIO terminal with an SD card, speaker, and accelerometer
+- The user must have an Android phone
 - An active internet connection is required to search for songs
-- The user only downloads copyright free music
+- The user only downloads copyright-free music

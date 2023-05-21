@@ -31,7 +31,10 @@ Usages:
 - In `WorkoutManager.java`
 - In `User.java`
 
-#### Wio terminal - Deserialize upon reception of shared MQTT-topic in `MqttConnection.h`
+#### Wio terminal - `MqttConnection.h`
+
+
+**Deserialize upon reception of shared MQTT-topic**
 
 - **Note:** All of the topics mentioned below can be found in [Overview Of MQTT Topics](#overview-of-mqtt-topics). Keep in mind that not all of our topics are documented below, but are to be further discovered in the source code.
 
@@ -42,14 +45,4 @@ Usages:
 - Topic: "User/Workout/Start" --> `updateChart(char json[])` --> Deserialize `WorkoutManager.java` object to access its variables
 
 
-- Topic: "Music/Data/Change" --> `updateSongData(char json[])` -- > Text
-
-
-- Topic: "Music/Loop" --> Execution trigger --> `startStreaming()` --> Publish topic: "request/notes"
-
-
-- Topic: "Music/Song/Notes"
-- `updateSong(char json[])` --> Text
-
-- Topic: "stop/workout"
-- `stopWorkout(char json[])` --> Text
+- Topic: "Music/Loop" --> Execution trigger --> `startStreaming()` --> Publish topic: "request/notes" --> SongLibraryAdapter.java gets subscribed topic

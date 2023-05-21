@@ -7,12 +7,6 @@
 
 ![image](uploads/e89120cbe2c310f3e1722ba29d233811/image.png)
 
-
-# System Topic Construction Diagram
-
-![SystemsDevelopmentDiagram1](uploads/4277210559146cbed84bce775c7cafe9/SystemsDevelopmentDiagram1.png)
-
-
 # Arduino Class Diagram
 
 ![Arduino Class Diagram](uploads/a12187b9fb4e86ae05d30d94bce1eac0/UML_class.jpeg)

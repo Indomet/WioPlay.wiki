@@ -51,4 +51,12 @@ TODO write the format of how the WIO communicates with the phone
 - `updateSongData(char json[])` -- > Text
 
 
-- Topic: "Music/Loop" --> Text
+- Topic: "Music/Loop"
+- `startStreaming()` --> Text
+
+
+- Topic: "Music/Song/Notes"
+- `updateSong(char json[])` --> Text
+
+- Topic: "stop/workout"
+- `stopWorkout(char json[])` --> Text

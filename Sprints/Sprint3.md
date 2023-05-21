@@ -25,6 +25,8 @@ Issues labeled `out-of-scope` signifies our future updates if we were to continu
 
 * Clone local back-up repositories or push changes remotely on separate branches before merging branches whose internal functionalities are differentiated by a significant number of commits - Prevent the loss of changes
 
+* **In regards of code-implementation, there's always a way to optimize or polish one's code to fulfil its purpose:** In previous courses we learned about the SOLID principles for maintainability and the reduction of time complexity with efficient algorithms. In this course, one thing we learned among other things is that the way you write algorithms affects the space complexity. As mentioned earlier in this page, we couldn't send the song-notes in one whole string due to the resulting space required for the wio terminal to recieve it. Therefore, we changed the algorithm and divided the string into sequential sub-strings.
+
 
 
 # Learning Outcomes

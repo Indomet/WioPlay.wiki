@@ -115,17 +115,19 @@ There are 3 buttons that you can use on the terminal to control the flow of the 
 
 ![ha](uploads/6da8e9924117f8c567b839684d404eb9/ha.png)This is the burndown chart. Here you can see a bunch of useful statistics that are highlighted above.
 
-This is how it looks in the app
+This is how it looks in the terminal
+
+![1684675492985-removebg-preview](uploads/aed00dd84c061d3c01a32859ebe0ddf2/1684675492985-removebg-preview.png)
 
 ### End of workout display
 
 Upon achieving your calorie goal that you indicated from the phone, you will be presented with an end screen on the WIO terminal
 
-//Insert hihgligheted workout finished
+![1684611767023-removebg-preview](uploads/e08f262adf1e3ca88180d521af71bacd/1684611767023-removebg-preview.png)
 
 However, if you failed to finish the workout during the timeframe given, you will be presented with this screen
 
-//insert highligeted workout failed
+![1684602502222-removebg-preview](uploads/9efa21e63dc2573a319601d8413fe953/1684602502222-removebg-preview.png)
 
 ### Working out with the WIO terminal
 

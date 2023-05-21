@@ -88,7 +88,7 @@ Pat yourself on the back champ :tada: and wipe off the sweat :muscle:
 
 ## WIO Terminal
 
-### Perquisites
+### Prerequisites
 
 * Please ensure that you have a [Grove speaker module](https://wiki.seeedstudio.com/Grove-Speaker/) and a [Battery module](https://www.seeedstudio.com/Wio-Terminal-Chassis-Battery-650mAh-p-4756.html) that is connected to your WIO terminal and wait for the connection to be established
 * Lastly, make sure you have an SD card inserted in the highlighted slot below

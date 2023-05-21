@@ -91,6 +91,7 @@ Pat yourself on the back champ :tada: and wipe off the sweat :muscle:
 ### Perquisites
 
 * Please ensure that you have a [Grove speaker module](https://wiki.seeedstudio.com/Grove-Speaker/) and a [Battery module](https://www.seeedstudio.com/Wio-Terminal-Chassis-Battery-650mAh-p-4756.html) that is connected to your WIO terminal and wait for the connection to be established
+* Lastly make sure you have an SD card insert in the highlighted slot below
 
   //INSERT PIC OF WIO TERMINAL CONNECTED TO WIFI
 * Alternatively, if the connection gets stuck, try restarting the terminal using the highlighted button below
@@ -112,9 +113,9 @@ There are 3 buttons that you can use on the terminal to control the flow of the 
 
 ### Burndown chart display
 
-//INSERT PIC OF BURNDOWN CHART 
+![ha](uploads/6da8e9924117f8c567b839684d404eb9/ha.png)This is the burndown chart. Here you can see a bunch of useful statistics that are highlighted above.
 
-///INSERT DESCPRITION AND EXPLAMNATION OF WHAT IT IS
+This is how it looks in the app
 
 ### End of workout display
 

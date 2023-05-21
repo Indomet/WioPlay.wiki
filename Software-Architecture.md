@@ -12,3 +12,25 @@ The Wio Terminal calculates the calories burnt by the user by using the accelero
 
 ## Communication specifics
 TODO write the format of how the WIO communicates with the phone 
+
+
+#### Android Application
+
+- We have a reusable method for serialization in Util.java: `objectToJSON(Object object)` that converts an object to a string
+- This method is used in two classes for two different purposes
+
+
+##### NewWorkoutFragment.java
+
+- Object type: WorkoutManager.java
+
+
+##### SettingsFragment.java
+
+- Object type: User.java
+
+
+
+#### Wio terminal
+
+- Deserialization: Convert string to object

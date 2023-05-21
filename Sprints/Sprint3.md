@@ -13,14 +13,14 @@ Issues labeled `out-of-scope` signifies our future updates if we were to continu
 ### Hardware limitations
 
 
-* **Impossibility of sending an MQTT message of a string containing notes for an entire song:** Too much space when sending a string containing all notes - We came up with a solution to send sequential song-note-chunks
+* **Impossibility of sending an MQTT message of a string containing notes for an entire song:** The wio terminal crashed when it recieves a string containing all notes. We were forced to align our thoughts with space complexity in order to implement the feature of being able to play songs from the speaker without hard coding these notes in Arduino. We came up with a solution to send sequential song-note-chunks, where each chunk is a substring of equal length `(except the last one if the song-note-string can't be divided into N chunks)`
 
-* **Impossibility of sending pictures along with the string of song notes:** RAM limited, images were bigger than the music itself, you can't chunk the images
+* **Impossibility of sending pictures along with the string of song notes:** Since the images were bigger than the song-notes combined with the impracticality of chunking images, we made the decision to exclude this idea from our project. We could have hard coded every single song-image in Arduino, but that would cause an inconsistent unmaintainable code. As mentioned in the bullet-point above we do not hardcode our songs. Hence, hardcoding the images would just detoriate our project from the developers' point of view
 
 
 ### Other
 
-* Work closer to the main branch - Push to the main more frequently to avoid large, complex, and time consuming merge conflicts
+* **Work closer to the main branch:** Push to the main more frequently to avoid large, complex, and time consuming merge conflicts
 
 
 * Clone local back-up repositories or push changes remotely on separate branches before merging branches whose internal functionalities are differentiated by a significant number of commits - Prevent the loss of changes

@@ -2,10 +2,10 @@ This page includes some insight and documentation about the Note Parser module o
 
 [TOC]
 
-# Problem:
+# Problem
 The initial goal was to play any music file on the speaker, but I realised that it was simply not possible given the capabilities of a typical micro-processor speaker. The speaker was only capable of playing 1 frequency at a time which introduced a hurdle.
 
-# Solution:
+# Solution
 Although generic music formats can't be played on the speaker, you can still replicate playing songs by writing the corresponding frequency of each note and looping through the set.
 
 ## Writing Notes Manually:
@@ -43,7 +43,7 @@ The missing piece of the puzzle was now to link the parser with the rest of the 
 
 I wanted to have a consistent and super easy procedure for adding future subscriptions to the project. 
 
-### Requirements:
+### Requirements
 - A subscription must be addable by simply adding a new class which includes it's corresponding topic
 - The program shall load all the classes and automatically take care of subscribing
 

@@ -49,7 +49,7 @@ Issues labeled `out-of-scope` signifies our future updates if we were to continu
 
 # Video
 
-Link here
+[Group 10 WioPlay Demo](https://www.youtube.com/watch?v=E4AoKy7i2mA)
 
 # Retrospection
 

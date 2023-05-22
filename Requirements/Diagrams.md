@@ -9,7 +9,8 @@
 
 # Arduino Class Diagram
 
-![Arduino Class Diagram](uploads/a12187b9fb4e86ae05d30d94bce1eac0/UML_class.jpeg)
+![Arduino_Class_Diagram_-_Mini_project](uploads/3a11ef7a0296eb1f1120fe7f7fed3913/Arduino_Class_Diagram_-_Mini_project.png)
+
 
 # Android App Class Diagram
 

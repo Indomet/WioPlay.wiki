@@ -2,10 +2,10 @@
 
 The purpose of this Wiki page is to have an accessible place to store all requirements that are related to the project. Therefore, we have split the requirements into 5 parts.
 
-1. [Android UI](requirements/android-ui): This section will include all the requirements needed of the UI. Meaning that all the requirements derived from the visual aspects of the Android app are placed there.
-2. [MQTT communication](requirements/mqtt-communication): Includes requirements that are related to establishing a connection between the WIO terminal and the Android phone.
-3. [Music Player](requirements/music-player): A big part of the app is the ability to play music. Hence, why we gathered all music-playing requirements on that page.
-4. [Workout Tracker](requirements/workout-tracker): The app serves as a means to motivate users to achieve their fitness goals. So, all requirements related to tracking workouts such as calories burnt and starting a workout are there.
+1. [[Android UI]]: This section will include all the requirements needed of the UI. Meaning that all the requirements derived from the visual aspects of the Android app are placed there.
+2. [[MQTT communication]]: Includes requirements that are related to establishing a connection between the WIO terminal and the Android phone.
+3. [[Music Player]]: A big part of the app is the ability to play music. Hence, why we gathered all music-playing requirements on that page.
+4. [[Workout Tracker]]: The app serves as a means to motivate users to achieve their fitness goals. So, all requirements related to tracking workouts such as calories burnt and starting a workout are there.
 
 ## Methodologies used for gathering requirements
 

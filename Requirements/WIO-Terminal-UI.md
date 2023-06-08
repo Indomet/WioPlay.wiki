@@ -1,6 +1,6 @@
 ## Functional Requirements
-- The system shall allow scene navigation between the Music UI and Burndown Chart UI. https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/26 https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/9
-- The system shall include indicators for the previous and next song, as well as a pause button (visual representation). https://git.chalmers.se/courses/dit113/2023/group-10/group-10-dit113-v23-mini-project-systems-development/-/issues/26
+- The system shall allow scene navigation between the Music UI and Burndown Chart UI. [#26](https://github.com/Indomet/WioPlay/issues/26) [#9](https://github.com/Indomet/WioPlay/issues/9)
+- The system shall include indicators for the previous and next song, as well as a pause button (visual representation). [#26](https://github.com/Indomet/WioPlay/issues/26)
 
 ## Non-functional requirements
 

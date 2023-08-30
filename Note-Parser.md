@@ -8,7 +8,7 @@ The initial goal was to play any music file on the speaker, but I realised that 
 # Solution
 Although generic music formats can't be played on the speaker, you can still replicate playing songs by writing the corresponding frequency of each note and looping through the set.
 
-## Writing Notes Manually:
+## Writing Notes:
 
 ### The Naïve Attempt
 
